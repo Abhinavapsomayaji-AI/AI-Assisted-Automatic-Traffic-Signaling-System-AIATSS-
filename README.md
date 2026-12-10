@@ -72,7 +72,7 @@ It is going to take some time to apply this in real life but ultimately for this
 It is common in major cities with heavy traffic, emergency vehicles like fire engines, ambulances, or government vehicles may get stuck in congestion, causing critical delays. I want to design AIATSS so that through its Computer Vision (CV) systems, prior information from nearby signals or manual input from traffic personnel it automatically grants a high-priority green signal in the direction of the emergency vehicle.
 
 
-##  How to Run
+##  How to Run🚀:
 Clone the repository and run the simulation locally using Jupyter Notebook:
 
 ```bash
